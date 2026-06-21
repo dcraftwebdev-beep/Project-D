@@ -1,0 +1,94 @@
+:root {
+  /* surface */
+  --paper: #f4f3ee;
+  --paper-deep: #ecebe3;
+  --card: #ffffff;
+
+  /* ink */
+  --ink: #1b1a17;
+  --ink-soft: #46433d;
+  --muted: #8b867c;
+  --muted-2: #a9a499;
+
+  /* lines */
+  --line: #e5e2d9;
+  --line-soft: #edebe3;
+
+  /* signal */
+  --pine: #15583c;
+  --pine-bright: #1b7a52;
+  --amber: #a8741a;
+  --slate: #6e6a62;
+  --danger: #a23b2a;
+
+  /* type */
+  --font-display: 'Fraunces', Georgia, serif;
+  --font-body: 'Inter', system-ui, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+
+  /* motion */
+  --ease: cubic-bezier(0.22, 0.61, 0.36, 1);
+  --shadow-card: 0 1px 2px rgba(27, 26, 23, 0.04), 0 8px 24px -16px rgba(27, 26, 23, 0.18);
+  --shadow-lift: 0 2px 4px rgba(27, 26, 23, 0.05), 0 18px 40px -22px rgba(27, 26, 23, 0.28);
+  --shadow-panel: -24px 0 60px -30px rgba(27, 26, 23, 0.35);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+* {
+  margin: 0;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  font-family: var(--font-body);
+  background: var(--paper);
+  color: var(--ink);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+a {
+  color: inherit;
+}
+
+::selection {
+  background: var(--pine-bright);
+  color: #fff;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+  }
+}

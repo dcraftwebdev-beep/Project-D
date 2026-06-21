@@ -1,0 +1,51 @@
+.toast {
+  position: fixed;
+  bottom: 26px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 200;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--ink);
+  color: #f4f3ee;
+  padding: 12px 20px;
+  border-radius:4px;
+  font-size: 14px;
+  font-weight: 500;
+  box-shadow: 0 18px 40px -18px rgba(27, 26, 23, 0.6);
+  animation: pop 0.26s var(--ease);
+}
+
+.dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--pine-bright);
+}
+
+.error {
+  background: var(--danger);
+}
+
+.error .dot {
+  background: #fff;
+}
+
+.leaving {
+  animation: out 0.3s var(--ease) forwards;
+}
+
+@keyframes pop {
+  from {
+    opacity: 0;
+    transform: translateX(-50%) translateY(10px);
+  }
+}
+
+@keyframes out {
+  to {
+    opacity: 0;
+    transform: translateX(-50%) translateY(10px);
+  }
+}
